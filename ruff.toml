@@ -1,0 +1,9 @@
+target-version = "py312"
+line-length = 110
+extend-exclude = ["behaveai", "neurosam/sam2", "prompt_export"]
+
+[lint]
+select = ["E4", "E7", "E9", "F", "W", "I", "B0", "B904", "PIE", "PLE", "LOG", "RUF043", "RUF059"]
+
+[lint.isort]
+known-first-party = ["behaveagent_cli", "behaveagent_qt", "core", "graph", "interactive_tools", "neurosam", "prompt", "tools"]

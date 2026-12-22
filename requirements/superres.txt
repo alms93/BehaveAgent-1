@@ -1,0 +1,4 @@
+# After ./install.sh, use pip install --no-build-isolation -r requirements/superres.txt.
+-r ../requirements.txt
+basicsr==1.4.2
+realesrgan==0.3.0

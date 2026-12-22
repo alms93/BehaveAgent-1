@@ -1,0 +1,57 @@
+# BehaveAgent desktop and CLI, Python 3.12 on Linux x86-64.
+-c requirements/constraints.txt
+# The standard Linux wheels for this pair include CUDA 12.8 support.
+torch==2.8.0
+torchvision==0.23.0
+
+# Tracking, video and the bundled SAM 2 backend
+numpy==1.26.4
+opencv-python==4.11.0.86
+pillow>=11.3,<13
+h5py>=3.12,<4
+hydra-core==1.3.2
+omegaconf==2.3.0
+iopath==0.1.10
+decord2==3.2.0
+pycocotools>=2.0.8,<3
+huggingface-hub>=0.34,<1
+tqdm>=4.67,<5
+aiohttp>=3.12,<4
+
+# Data analysis, plots and reports
+pandas>=2.3,<3
+tabulate>=0.9,<1
+scipy>=1.16,<1.18
+matplotlib>=3.8.4,<3.11
+scikit-learn>=1.7,<1.9
+statsmodels>=0.14.5,<0.15
+pyarrow>=21,<25
+seaborn==0.13.2
+imageio>=2.37,<3
+imageio-ffmpeg>=0.6,<1
+Markdown>=3.8,<4
+PyPDF2==3.0.1
+
+# Agent graph, API providers and configuration
+langchain-core>=0.3.74,<0.4
+langgraph==0.6.4
+langgraph-prebuilt==0.6.4
+langgraph-checkpoint>=2.1.1,<3
+langchain-openai==0.3.28
+langchain-anthropic==0.3.18
+langchain-google-genai==2.0.10
+openai>=1.99.3,<2
+anthropic>=0.61,<1
+google-genai==2.8.0
+google-generativeai==0.8.5
+pydantic>=2.11,<3
+python-dotenv>=1.1,<2
+requests>=2.32.4,<3
+httpx>=0.28.1,<1
+typing-extensions>=4.14,<5
+
+# Desktop and terminal
+PyQt6==6.10.0
+PyQt6-WebEngine==6.10.0
+rich>=13.7,<15
+prompt-toolkit>=3.0.43,<4

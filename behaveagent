@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
+python=behaveai/bin/python
+if [[ ! -x "$python" ]]; then
+    python=python
+    if ! command -v "$python" >/dev/null; then
+        echo "Run ./install.sh or activate the environment with BehaveAgent's dependencies." >&2
+        exit 1
+    fi
+fi
+
+if [[ "${1:-}" == --gui ]]; then
+    shift
+    exec "$python" -m behaveagent_qt.main "$@"
+fi
+exec "$python" -m behaveagent_cli "$@"

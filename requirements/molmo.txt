@@ -1,0 +1,6 @@
+-r ../requirements.txt
+transformers==4.57.1
+accelerate>=1.10,<2
+einops>=0.8,<1
+bitsandbytes>=0.48,<0.51
+timm>=1.0,<2
