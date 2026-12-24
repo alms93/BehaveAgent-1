@@ -1,10 +1,10 @@
 <h1><img src="themes/logo_r.png" width="64" alt="BehaveAgent logo" align="absmiddle"> BehaveAgent</h1>
 
-**An AI agent for behavior and electrophysiology in the life sciences**
+**An AI agent for behavior and neuroscience**
 
 <a href="docs/media/BehaveAgent_promo.mp4"><img src="docs/media/BehaveAgent_preview.gif" width="100%" alt="BehaveAgent labels frames, tracks mice, applies a rule it was taught, trains models for a new experiment and tests its own hypotheses"></a>
 
-[Watch the video](docs/media/BehaveAgent_promo.mp4) (1 min 22 s, with sound)
+[Website and documentation](https://behaveagent.github.io/) and [video](docs/media/BehaveAgent_promo.mp4) (1 min 22 s, with sound)
 
 BehaveAgent analyzes animal behavior and electrophysiology. Add your recordings
 and describe your question in plain words. The agent plans the work, trains the
@@ -57,7 +57,7 @@ CUDA 12.8 and about 20 GB of free space, plus room for your data.
 sudo apt update
 sudo apt install git python3.12-venv ffmpeg libgl1 libegl1 libxkbcommon-x11-0 \
   libxcb-cursor0 libxcb-icccm4 libxcb-keysyms1 libxcb-xkb1 libnss3 libasound2t64
-git clone https://github.com/alms93/BehaveAgent-1.git BehaveAgent
+git clone https://github.com/alms93/BehaveAgent.git
 cd BehaveAgent
 ./install.sh
 ```
@@ -157,7 +157,7 @@ analysis. bioRxiv (2025). <https://doi.org/10.1101/2025.05.15.653585>
 
 ## Questions
 
-Open an [issue on GitHub](https://github.com/alms93/BehaveAgent-1/issues).
+Open an [issue on GitHub](https://github.com/alms93/BehaveAgent/issues).
 
 ## License and credits
 
